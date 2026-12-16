@@ -434,7 +434,7 @@
                 tr
                   td(rowspan="2") Según la naturaleza del gasto
                   td Operación o rutinario
-                  td Incluye los gastos habituales del mantenimiento, como lubricantes, filtros, repuestos de desgaste y mano de obra para servicios periódicos.
+                  td Incluye los gastos habituales de mantenimiento, como lubricantes, filtros, repuestos de desgaste y mano de obra para servicios periódicos.
                 tr
                   td Inversión o reparaciones mayores
                   td Contempla recursos destinados a intervenciones de mayor alcance, como reconstrucciones o reparaciones importantes de componentes y sistemas.
@@ -446,7 +446,7 @@
           LineaTiempoD.color-acento-botones.especial.mb-4
             .row(numero="1" titulo="Revisar el plan de mantenimiento")
               .col-12.mb-0
-                p.mb-0 Identificar los componentes necesarios para atender posibles fallas y mantener existencias de aquellos cuya ausencia pueda ocasionar la detención prolongada de equipos importantes.
+                p.mb-0 Identificar las actividades previstas, las máquinas que requieren intervención y los periodos establecidos para su ejecución.
             .row(numero="2" titulo="Determinar los recursos necesarios")
               .col-12.mb-0
                 p.mb-0 Establecer las cantidades de repuestos, insumos, herramientas y servicios requeridos para cumplir las actividades.

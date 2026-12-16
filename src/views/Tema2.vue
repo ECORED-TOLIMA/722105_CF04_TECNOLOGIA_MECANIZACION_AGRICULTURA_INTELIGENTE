@@ -358,7 +358,7 @@
             img.anexo-chequeo__imagen(src="@/assets/curso/temas/t2/img-32.svg", alt="")
 
           .col-md.col-lg-6.anexo-chequeo__contenido
-            h3.anexo-chequeo__titulo Anexo 01: Lista de chequeo diagnostico maquinaria agrícola
+            h3.anexo-chequeo__titulo Anexo 01: Lista de chequeo diagnóstico de maquinaria agrícola
 
             p.mb-4 La lista de chequeo, constituye un formato de apoyo para registrar la información obtenida durante la inspección de los equipos. Su diligenciamiento puede adaptarse de acuerdo con el tipo de maquinaria, los sistemas evaluados y los formatos establecidos por cada empresa.
 

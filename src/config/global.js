@@ -325,11 +325,11 @@ export default {
   referencias: [
     {
       referencia:
-        'American Society of Agricultural and Biological Engineers. (2011). ASAE D497.7 MAR2011 (R2020): Agricultural machinery management data. ASABE.',
+        'American Society of Agricultural and Biological Engineers. (2011). ASAE D497.7 MAR2011 (R2020): Agricultural machinery management data.',
     },
     {
       referencia:
-        'Asociación Española de Normalización. (2018). UNE-EN 13306:2018. Mantenimiento: terminología del mantenimiento. UNE.',
+        'Asociación Española de Normalización. (2018). UNE-EN 13306:2018. Mantenimiento: terminología del mantenimiento.',
       link: 'https://www.une.org/encuentra-tu-norma/busca-tu-norma/norma?c=N0060338',
     },
     {
@@ -340,6 +340,15 @@ export default {
     {
       referencia:
         'Moubray, J. (2004). Mantenimiento centrado en confiabilidad (RCM II) (2.ª ed.). Aladon.',
+    },
+    {
+      referencia:
+        'Presidencia de la República de Colombia. (2015). Decreto 1072 de 2015.',
+      link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=72173',
+    },
+    {
+      referencia: 'República de Colombia. (2015). Decreto 1076 de 2015.',
+      link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=78153',
     },
   ],
   creditos: [
@@ -414,6 +423,6 @@ export default {
     imagenes:
       'Fotografías y vectores tomados de <a href="https://www.freepik.es/" target="_blank">www.freepik.es</a>, <a href="https://www.shutterstock.com/" target="_blank">www.shutterstock.com</a>, <a href="https://unsplash.com/" target="_blank">unsplash.com </a>y <a href="https://www.flaticon.com/" target="_blank">www.flaticon.com</a>',
     creativeCommons:
-      'Licencia creative commons CC BY-NC-SA<br><a href="https://creativecommons.org/licenses/by-nc-sa/2.0/" target="_blank">ver licencia</a>',
+      'Licencia Creative Commons CC BY-NC-SA<br><a href="https://creativecommons.org/licenses/by-nc-sa/2.0/" target="_blank">ver licencia</a>',
   },
 }
