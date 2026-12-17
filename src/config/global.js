@@ -338,6 +338,10 @@ export default {
       link: 'https://www.extension.iastate.edu/agdm/crops/pdf/a3-29.pdf',
     },
     {
+      referencia: 'Ministerio del Trabajo. (2019). Resolución 0312 de 2019.',
+      link: 'https://www.fondoriesgoslaborales.gov.co/wp-content/uploads/2018/09/RESOLUCION-0312-DEL-2019.pdf',
+    },
+    {
       referencia:
         'Moubray, J. (2004). Mantenimiento centrado en confiabilidad (RCM II) (2.ª ed.). Aladon.',
     },
